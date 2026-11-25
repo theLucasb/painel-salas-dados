@@ -350,8 +350,8 @@
   {
     "data": "2026-11-14",
     "diaSemana": "SÁBADO",
-    "sala": "SALA 01",
-    "turma": "TÉC. ELETROTÉCNICA"
+    "sala": "SALA MÓVEL 02",
+    "turma": "Curso de Instalador de Ar Condicionado"
   },
   {
     "data": "2026-11-14",
@@ -363,7 +363,7 @@
     "data": "2026-11-14",
     "diaSemana": "SÁBADO",
     "sala": "LAB. ELÉTRICA",
-    "turma": "Curso de Instalador de Ar Condicionado"
+    "turma": "Eletrotécnica - 4º MOD"
   },
   {
     "data": "2026-11-16",
@@ -406,12 +406,6 @@
     "diaSemana": "SEGUNDA-FEIRA",
     "sala": "LAB. VESTUÁRIO",
     "turma": "Tec.Vestuário- 1º Mod Presencial"
-  },
-  {
-    "data": "2026-11-17",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "SAEP DESENV. SISTEMAS"
   },
   {
     "data": "2026-11-17",
@@ -476,6 +470,12 @@
   {
     "data": "2026-11-18",
     "diaSemana": "QUARTA-FEIRA",
+    "sala": "SALA MÓVEL 02",
+    "turma": "EJA - SESI"
+  },
+  {
+    "data": "2026-11-18",
+    "diaSemana": "QUARTA-FEIRA",
     "sala": "LAB. INFORMÁTICA",
     "turma": "Aux. Informática Turma 01"
   },
@@ -510,6 +510,12 @@
     "turma": "Eletromecanica"
   },
   {
+    "data": "2026-11-19",
+    "diaSemana": "QUINTA-FEIRA",
+    "sala": "LAB. AUTOMAÇÃO",
+    "turma": "Wordskills"
+  },
+  {
     "data": "2026-11-20",
     "diaSemana": "SEXTA-FEIRA",
     "sala": "SALA 01",
@@ -530,8 +536,14 @@
   {
     "data": "2026-11-21",
     "diaSemana": "SÁBADO",
-    "sala": "LAB. ELÉTRICA",
+    "sala": "SALA MÓVEL 02",
     "turma": "Curso de Instalador de Ar Condicionado"
+  },
+  {
+    "data": "2026-11-21",
+    "diaSemana": "SÁBADO",
+    "sala": "LAB. ELÉTRICA",
+    "turma": "Eletrotécnica - 4º MOD"
   },
   {
     "data": "2026-11-23",
@@ -578,12 +590,6 @@
   {
     "data": "2026-11-24",
     "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "SAEP DESENV. SISTEMAS"
-  },
-  {
-    "data": "2026-11-24",
-    "diaSemana": "TERÇA-FEIRA",
     "sala": "LAB. INFORMÁTICA",
     "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
   },
@@ -615,7 +621,7 @@
     "data": "2026-11-25",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "SALA 01",
-    "turma": "Aux. Informática Turma 02"
+    "turma": "SAEP DESENV. SISTEMAS"
   },
   {
     "data": "2026-11-25",
@@ -633,7 +639,7 @@
     "data": "2026-11-25",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 01"
+    "turma": "Aux. Informática Turma 01 e 02"
   },
   {
     "data": "2026-11-25",
@@ -664,6 +670,12 @@
     "diaSemana": "QUINTA-FEIRA",
     "sala": "LAB. MECÂNICA",
     "turma": "Eletromecanica"
+  },
+  {
+    "data": "2026-11-27",
+    "diaSemana": "SEXTA-FEIRA",
+    "sala": "SALA 01",
+    "turma": "EJA Sesi"
   },
   {
     "data": "2026-11-27",
