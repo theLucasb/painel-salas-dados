@@ -656,8 +656,20 @@
   {
     "data": "2026-11-26",
     "diaSemana": "QUINTA-FEIRA",
+    "sala": "SALA 02",
+    "turma": "EJA - RDS"
+  },
+  {
+    "data": "2026-11-26",
+    "diaSemana": "QUINTA-FEIRA",
     "sala": "SALA 03",
     "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
+  },
+  {
+    "data": "2026-11-26",
+    "diaSemana": "QUINTA-FEIRA",
+    "sala": "SALA MÓVEL 01",
+    "turma": "Eja SESI"
   },
   {
     "data": "2026-11-26",
