@@ -1,728 +1,242 @@
 [
   {
-    "data": "2026-11-03",
+    "data": "2026-12-01",
     "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "Aulão Enem Sesi"
-  },
-  {
-    "data": "2026-11-03",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
-  },
-  {
-    "data": "2026-11-03",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "Palestra Mundo Senai"
-  },
-  {
-    "data": "2026-11-03",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Treinamento Altus - CLPS"
-  },
-  {
-    "data": "2026-11-03",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
-  },
-  {
-    "data": "2026-11-03",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 3º E 4º MOD"
-  },
-  {
-    "data": "2026-11-03",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. VESTUÁRIO",
-    "turma": "Tec.Vestuário- 1º Mod Presencial"
-  },
-  {
-    "data": "2026-11-04",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "Solid works"
-  },
-  {
-    "data": "2026-11-04",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Aux Administrativo"
-  },
-  {
-    "data": "2026-11-04",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "ORATÓRIA"
-  },
-  {
-    "data": "2026-11-04",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Treinamento Altus - CLPS"
-  },
-  {
-    "data": "2026-11-04",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Eletromecanica"
-  },
-  {
-    "data": "2026-11-04",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "Solid works"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Mundo SENAI"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "Palestra - Geradores"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA MÓVEL 01",
-    "turma": "EJA - Sesi"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 02"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Eletromecanica"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-05",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. VESTUÁRIO",
-    "turma": "Oficina Mundo Senai"
-  },
-  {
-    "data": "2026-11-06",
-    "diaSemana": "SEXTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "EJA Sesi"
-  },
-  {
-    "data": "2026-11-06",
-    "diaSemana": "SEXTA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Assistente Administrativo - EJA"
-  },
-  {
-    "data": "2026-11-07",
-    "diaSemana": "SÁBADO",
-    "sala": "SALA 01",
-    "turma": "SAEP - Eletromecânica"
-  },
-  {
-    "data": "2026-11-07",
-    "diaSemana": "SÁBADO",
-    "sala": "SALA MÓVEL 02",
-    "turma": "Curso de Instalador de Ar Condicionado"
-  },
-  {
-    "data": "2026-11-07",
-    "diaSemana": "SÁBADO",
-    "sala": "LAB. MECÂNICA",
-    "turma": "SAEP - Eletromecânica"
-  },
-  {
-    "data": "2026-11-07",
-    "diaSemana": "SÁBADO",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "Eletromecânica 4º MOD"
-  },
-  {
-    "data": "2026-11-07",
-    "diaSemana": "SÁBADO",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "Eletrotécnica - 4º MOD"
-  },
-  {
-    "data": "2026-11-08",
-    "diaSemana": "DOMINGO",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "T"
-  },
-  {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
     "sala": "SALA 01",
     "turma": "TÉC. ADMINISTRAÇÃO"
   },
   {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
+    "data": "2026-12-01",
+    "diaSemana": "TERÇA-FEIRA",
     "sala": "SALA 02",
-    "turma": "Aux Administrativo"
+    "turma": "SAEP DESENV SISTEMAS"
   },
   {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
+    "data": "2026-12-01",
+    "diaSemana": "TERÇA-FEIRA",
     "sala": "SALA 03",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "SALA MÓVEL 01",
-    "turma": "mecânico industrial"
-  },
-  {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 01"
-  },
-  {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
-  },
-  {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
-  },
-  {
-    "data": "2026-11-09",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. VESTUÁRIO",
-    "turma": "Tec.Vestuário- 1º Mod Presencial"
-  },
-  {
-    "data": "2026-11-10",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "AVALIAÇÃO SAEP qualidade"
-  },
-  {
-    "data": "2026-11-10",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA MÓVEL 01",
-    "turma": "mecânico industrial"
-  },
-  {
-    "data": "2026-11-10",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-10",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
-  },
-  {
-    "data": "2026-11-10",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
     "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
   },
   {
-    "data": "2026-11-10",
+    "data": "2026-12-01",
     "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. ELÉTRICA",
+    "sala": "LAB. INFORMÁTICA",
+    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
+  },
+  {
+    "data": "2026-12-01",
+    "diaSemana": "TERÇA-FEIRA",
+    "sala": "LAB. MECÂNICA",
+    "turma": "Mecanico e Usinagem"
+  },
+  {
+    "data": "2026-12-01",
+    "diaSemana": "TERÇA-FEIRA",
+    "sala": "LAB. AUTOMAÇÃO",
     "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
   },
   {
-    "data": "2026-11-10",
+    "data": "2026-12-01",
     "diaSemana": "TERÇA-FEIRA",
     "sala": "LAB. VESTUÁRIO",
     "turma": "Tec.Vestuário- 1º Mod Presencial"
   },
   {
-    "data": "2026-11-11",
+    "data": "2026-12-02",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "SALA 01",
-    "turma": "Aux. Informática Turma 02"
+    "turma": "SAEP DESENV SISTEMAS"
   },
   {
-    "data": "2026-11-11",
+    "data": "2026-12-02",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "SALA 02",
-    "turma": "ORATÓRIA"
-  },
-  {
-    "data": "2026-11-11",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-11",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA MÓVEL 01",
-    "turma": "Aux Administrativo"
-  },
-  {
-    "data": "2026-11-11",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 01"
-  },
-  {
-    "data": "2026-11-11",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Eletromecanica"
-  },
-  {
-    "data": "2026-11-11",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
-  },
-  {
-    "data": "2026-11-12",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "Aux. Informática Turma 02"
-  },
-  {
-    "data": "2026-11-12",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-12",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA MÓVEL 01",
-    "turma": "EJA - Sesi"
-  },
-  {
-    "data": "2026-11-12",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Solid works"
-  },
-  {
-    "data": "2026-11-12",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Eletromecanica"
-  },
-  {
-    "data": "2026-11-13",
-    "diaSemana": "SEXTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "EJA Sesi"
-  },
-  {
-    "data": "2026-11-13",
-    "diaSemana": "SEXTA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Assistente Administrativo - EJA"
-  },
-  {
-    "data": "2026-11-14",
-    "diaSemana": "SÁBADO",
-    "sala": "SALA MÓVEL 02",
-    "turma": "Curso de Instalador de Ar Condicionado"
-  },
-  {
-    "data": "2026-11-14",
-    "diaSemana": "SÁBADO",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "Eletromecânica 4º MOD"
-  },
-  {
-    "data": "2026-11-14",
-    "diaSemana": "SÁBADO",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "Eletrotécnica - 4º MOD"
-  },
-  {
-    "data": "2026-11-16",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "TÉC. ADMINISTRAÇÃO"
-  },
-  {
-    "data": "2026-11-16",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Aux Administrativo"
-  },
-  {
-    "data": "2026-11-16",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-16",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 01"
-  },
-  {
-    "data": "2026-11-16",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
-  },
-  {
-    "data": "2026-11-16",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
-  },
-  {
-    "data": "2026-11-16",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. VESTUÁRIO",
-    "turma": "Tec.Vestuário- 1º Mod Presencial"
-  },
-  {
-    "data": "2026-11-17",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "SALA MÓVEL 01",
-    "turma": "EJA - Sesi"
-  },
-  {
-    "data": "2026-11-17",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-17",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
-  },
-  {
-    "data": "2026-11-17",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
-  },
-  {
-    "data": "2026-11-17",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
-  },
-  {
-    "data": "2026-11-17",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. VESTUÁRIO",
-    "turma": "Tec.Vestuário- 1º Mod Presencial"
-  },
-  {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "Aux. Informática Turma 02"
-  },
-  {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Aux Administrattivo"
-  },
-  {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA MÓVEL 01",
     "turma": "INTELIGÊNCIA EMOCIONAL"
   },
   {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA MÓVEL 02",
-    "turma": "EJA - SESI"
-  },
-  {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 01"
-  },
-  {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Eletromecanica"
-  },
-  {
-    "data": "2026-11-18",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
-  },
-  {
-    "data": "2026-11-19",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA 03",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-19",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 02"
-  },
-  {
-    "data": "2026-11-19",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Eletromecanica"
-  },
-  {
-    "data": "2026-11-19",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "Wordskills"
-  },
-  {
-    "data": "2026-11-20",
-    "diaSemana": "SEXTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "EJA Sesi"
-  },
-  {
-    "data": "2026-11-20",
-    "diaSemana": "SEXTA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Assistente Administrativo - EJA"
-  },
-  {
-    "data": "2026-11-21",
-    "diaSemana": "SÁBADO",
-    "sala": "SALA 01",
-    "turma": "TÉC. ELETROTÉCNICA"
-  },
-  {
-    "data": "2026-11-21",
-    "diaSemana": "SÁBADO",
-    "sala": "SALA MÓVEL 02",
-    "turma": "Curso de Instalador de Ar Condicionado"
-  },
-  {
-    "data": "2026-11-21",
-    "diaSemana": "SÁBADO",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "Eletrotécnica - 4º MOD"
-  },
-  {
-    "data": "2026-11-23",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "TÉC. ADMINISTRAÇÃO"
-  },
-  {
-    "data": "2026-11-23",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "Aux Administrativo"
-  },
-  {
-    "data": "2026-11-23",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "Aux. Informática Turma 01"
-  },
-  {
-    "data": "2026-11-23",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
-  },
-  {
-    "data": "2026-11-23",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
-  },
-  {
-    "data": "2026-11-23",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-23",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. VESTUÁRIO",
-    "turma": "Tec.Vestuário- 1º Mod Presencial"
-  },
-  {
-    "data": "2026-11-24",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. INFORMÁTICA",
-    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
-  },
-  {
-    "data": "2026-11-24",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
-  },
-  {
-    "data": "2026-11-24",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. AUTOMAÇÃO",
-    "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
-  },
-  {
-    "data": "2026-11-24",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. ELÉTRICA",
-    "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
-  },
-  {
-    "data": "2026-11-24",
-    "diaSemana": "TERÇA-FEIRA",
-    "sala": "LAB. VESTUÁRIO",
-    "turma": "Tec.Vestuário- 1º Mod Presencial"
-  },
-  {
-    "data": "2026-11-25",
-    "diaSemana": "QUARTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "SAEP DESENV. SISTEMAS"
-  },
-  {
-    "data": "2026-11-25",
+    "data": "2026-12-02",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "SALA 03",
     "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
   },
   {
-    "data": "2026-11-25",
+    "data": "2026-12-02",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "SALA MÓVEL 01",
-    "turma": "INTELIGÊNCIA EMOCIONAL"
+    "turma": "Eja SESI"
   },
   {
-    "data": "2026-11-25",
+    "data": "2026-12-02",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "LAB. INFORMÁTICA",
     "turma": "Aux. Informática Turma 01 e 02"
   },
   {
-    "data": "2026-11-25",
+    "data": "2026-12-02",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "LAB. MECÂNICA",
     "turma": "Eletromecanica"
   },
   {
-    "data": "2026-11-25",
+    "data": "2026-12-02",
     "diaSemana": "QUARTA-FEIRA",
     "sala": "LAB. AUTOMAÇÃO",
     "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
   },
   {
-    "data": "2026-11-26",
+    "data": "2026-12-03",
     "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA 02",
-    "turma": "EJA - RDS"
+    "sala": "SALA 01",
+    "turma": "SAEP DESENV SISTEMAS"
   },
   {
-    "data": "2026-11-26",
+    "data": "2026-12-03",
     "diaSemana": "QUINTA-FEIRA",
     "sala": "SALA 03",
     "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
   },
   {
-    "data": "2026-11-26",
-    "diaSemana": "QUINTA-FEIRA",
-    "sala": "SALA MÓVEL 01",
-    "turma": "Eja SESI"
-  },
-  {
-    "data": "2026-11-26",
+    "data": "2026-12-03",
     "diaSemana": "QUINTA-FEIRA",
     "sala": "LAB. INFORMÁTICA",
     "turma": "Aux. Informática Turma 02"
   },
   {
-    "data": "2026-11-26",
+    "data": "2026-12-03",
     "diaSemana": "QUINTA-FEIRA",
     "sala": "LAB. MECÂNICA",
     "turma": "Eletromecanica"
   },
   {
-    "data": "2026-11-27",
-    "diaSemana": "SEXTA-FEIRA",
-    "sala": "SALA 01",
-    "turma": "EJA Sesi"
-  },
-  {
-    "data": "2026-11-27",
+    "data": "2026-12-04",
     "diaSemana": "SEXTA-FEIRA",
     "sala": "SALA 02",
     "turma": "Assistente Administrativo - EJA"
   },
   {
-    "data": "2026-11-30",
-    "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "SALA MÓVEL 02",
-    "turma": "Tec.Vestuário- 1º Mod Presencial"
+    "data": "2026-12-05",
+    "diaSemana": "SÁBADO",
+    "sala": "SALA 01",
+    "turma": "TÉC. ELETROTÉCNICA"
   },
   {
-    "data": "2026-11-30",
+    "data": "2026-12-05",
+    "diaSemana": "SÁBADO",
+    "sala": "LAB. AUTOMAÇÃO",
+    "turma": "Eletromecânica 4º MOD"
+  },
+  {
+    "data": "2026-12-07",
+    "diaSemana": "SEGUNDA-FEIRA",
+    "sala": "SALA 01",
+    "turma": "TÉC. ADMINISTRAÇÃO"
+  },
+  {
+    "data": "2026-12-07",
+    "diaSemana": "SEGUNDA-FEIRA",
+    "sala": "SALA 02",
+    "turma": "Mecânico de manutenção ind."
+  },
+  {
+    "data": "2026-12-07",
+    "diaSemana": "SEGUNDA-FEIRA",
+    "sala": "SALA 03",
+    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
+  },
+  {
+    "data": "2026-12-07",
     "diaSemana": "SEGUNDA-FEIRA",
     "sala": "LAB. INFORMÁTICA",
     "turma": "Aux. Informática Turma 01"
   },
   {
-    "data": "2026-11-30",
+    "data": "2026-12-07",
     "diaSemana": "SEGUNDA-FEIRA",
     "sala": "LAB. MECÂNICA",
-    "turma": "Mec. Ind./ Usinagem"
+    "turma": "Mecanico e Usinagem"
   },
   {
-    "data": "2026-11-30",
+    "data": "2026-12-07",
     "diaSemana": "SEGUNDA-FEIRA",
     "sala": "LAB. AUTOMAÇÃO",
     "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
   },
   {
-    "data": "2026-11-30",
+    "data": "2026-12-07",
     "diaSemana": "SEGUNDA-FEIRA",
-    "sala": "LAB. ELÉTRICA",
+    "sala": "LAB. VESTUÁRIO",
+    "turma": "Tec.Vestuário- 1º Mod Presencial"
+  },
+  {
+    "data": "2026-12-08",
+    "diaSemana": "TERÇA-FEIRA",
+    "sala": "LAB. MECÂNICA",
+    "turma": "Mecanico e Usinagem"
+  },
+  {
+    "data": "2026-12-08",
+    "diaSemana": "TERÇA-FEIRA",
+    "sala": "LAB. VESTUÁRIO",
+    "turma": "Tec.Vestuário- 1º Mod Presencial"
+  },
+  {
+    "data": "2026-12-09",
+    "diaSemana": "QUARTA-FEIRA",
+    "sala": "SALA 03",
     "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
+  },
+  {
+    "data": "2026-12-09",
+    "diaSemana": "QUARTA-FEIRA",
+    "sala": "LAB. MECÂNICA",
+    "turma": "Eletromecanica"
+  },
+  {
+    "data": "2026-12-09",
+    "diaSemana": "QUARTA-FEIRA",
+    "sala": "LAB. AUTOMAÇÃO",
+    "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
+  },
+  {
+    "data": "2026-12-10",
+    "diaSemana": "QUINTA-FEIRA",
+    "sala": "SALA 03",
+    "turma": "TÉC. ELETROTÉCNICA | 2º MÓD. PRESENCIAL"
+  },
+  {
+    "data": "2026-12-10",
+    "diaSemana": "QUINTA-FEIRA",
+    "sala": "LAB. MECÂNICA",
+    "turma": "Eletromecanica"
+  },
+  {
+    "data": "2026-12-11",
+    "diaSemana": "SEXTA-FEIRA",
+    "sala": "SALA 02",
+    "turma": "Assistente Administrativo - EJA"
+  },
+  {
+    "data": "2026-12-12",
+    "diaSemana": "SÁBADO",
+    "sala": "SALA 01",
+    "turma": "TÉC. ELETROTÉCNICA"
+  },
+  {
+    "data": "2026-12-14",
+    "diaSemana": "SEGUNDA-FEIRA",
+    "sala": "SALA 01",
+    "turma": "TÉC. ADMINISTRAÇÃO"
+  },
+  {
+    "data": "2026-12-15",
+    "diaSemana": "TERÇA-FEIRA",
+    "sala": "SALA 03",
+    "turma": "TÉC. AUTOMAÇÃO | 3º MÓD."
+  },
+  {
+    "data": "2026-12-15",
+    "diaSemana": "TERÇA-FEIRA",
+    "sala": "LAB. AUTOMAÇÃO",
+    "turma": "TÉC. AUTOMAÇÃO | 2º MÓD."
   }
 ]
